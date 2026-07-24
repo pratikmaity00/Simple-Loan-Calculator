@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOAN CALCULATOR</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>EMI Calculator</h1>
+        <form>
+            <div class="flex">
+                <label for="">Loan Amount $ : </label>
+                <input type="text" placeholder="e.g - 1000" id="amount">
+            </div>
+            <div class="flex">
+                <label for="">Interest Rate % : </label>
+                <input type="text" placeholder="e.g - 10" id="interest">
+            </div>
+            <div class="flex">
+                <label for="">Months To pay : </label>
+                <input type="text" placeholder="e.g - 6" id="month">
+            </div>
+            <input type="submit" value="Calculate">
+        </form>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
